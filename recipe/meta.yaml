@@ -1,5 +1,5 @@
 {% set name = "cron-descriptor" %}
-{% set version = "2.3.13" %}
+{% set version = "2.3.14" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/cron_descriptor-{{ version }}.tar.gz
-  sha256: 9e8102af4df5b3d10ed3f3a453ef240825d8dbdc16f1e03e50f679174f86540c
+  sha256: 94063705550bf0ca35a47ff975942c4722b8bd857b1856a9db1a8cfbdb1a40b1
 
 build:
   noarch: python
