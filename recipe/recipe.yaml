@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/prefix-dev/recipe-format/main/schema.json
+schema_version: 1
+
+context:
+  version: "2.3.14"
+
+package:
+  name: cron-descriptor
+  version: ${{ version }}
+
+source:
+  url: https://files.pythonhosted.org/packages/source/c/cron-descriptor/cron_descriptor-${{ version }}.tar.gz
+  sha256: 94063705550bf0ca35a47ff975942c4722b8bd857b1856a9db1a8cfbdb1a40b1
+
+build:
+  number: 1
+  noarch: python
+  script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
+
+requirements:
+  host:
+    - python ${{ python_min }}.*
+    - pip
+    - setuptools
+  run:
+    - python >=${{ python_min }}
+    - typing_extensions
+    - babel
+
+tests:
+  - python:
+      imports:
+        - cron_descriptor
+      pip_check: true
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
+
+about:
+  homepage: https://github.com/Salamek/cron-descriptor
+  license: MIT
+  license_file: LICENSE
+  summary: A Python library that converts cron expressions into human readable strings.
+  description: |
+    A Python library that converts cron expressions into human readable strings.
+
+extra:
+  recipe-maintainers:
+    - rxm7706
+    - mariusvniekerk
