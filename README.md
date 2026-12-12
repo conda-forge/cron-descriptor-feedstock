@@ -9,6 +9,8 @@ Package license: MIT
 
 Summary: A Python library that converts cron expressions into human readable strings.
 
+A Python library that converts cron expressions into human readable strings.
+
 Current build status
 ====================
 
