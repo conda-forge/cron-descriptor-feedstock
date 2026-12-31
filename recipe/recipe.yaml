@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "2.3.28"
+  version: "2.3.29"
 
 package:
   name: cron-descriptor
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/c/cron-descriptor/cron_descriptor-${{ version }}.tar.gz
-  sha256: da863f387de4cde75e6939677bc8985da52b20fd912a860e9d68f59197933989
+  sha256: 0ab9aec775529eb2c9108fa18c4f3cdef1bd530c35e3d59e97633a2a1ffa91b3
 
 build:
   number: 0
